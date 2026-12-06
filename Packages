@@ -1,0 +1,160 @@
+Package: ros-lyrical-uav-controllers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0-2026.12.06.17.57
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-uav-controllers
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 22697
+Depends: ros-lyrical-uav-controllers (= 0-2026.12.06.17.57)
+Filename: ./ros-lyrical-uav-controllers-dbgsym_0-2026.12.06.17.57_amd64.ddeb
+Size: 20409054
+MD5sum: d9d617c242303f03eb825166576cb56a
+SHA1: 388715ead7c02d56fb97bba4694e9206b986df48
+SHA256: 287972bef28a6139d2f540faa41ce299d259f8de5d03009fb767416748b3af75
+SHA512: 60d4ff29af71e663cdc9a0e48071ebaa88a021046c308193064e769d396501c2954ca76c7b89b51b8b1ccf12bc08360df065cf6f396fc76cf2237a06dc84a694
+Description: debug symbols for ros-lyrical-uav-controllers
+Build-Ids: 1ecb65c5678d13912ee9d8bc2c2d07040c18a763 2c8b0b5599e08e82cc79952e757a95e139d87ec1 2d1dfd4e62c5ac1a2f6750ac2fd5d355d3979ec8 4f07fe568873f28083529e2539e7bc248582935d 9024011a998a37fda0e5eca66466683154293942 cf6502d31b245d4f0fddccf7a497d86a99e12a9d fad94aad33226a3633535c5f60e9335145838c69
+
+Package: ros-lyrical-uav-controllers
+Architecture: amd64
+Version: 0-2026.12.06.17.57
+Priority: optional
+Section: misc
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 3748
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 4.3), libstdc++6 (>= 14), libeigen3-dev, ros-lyrical-control-msgs, ros-lyrical-control-toolbox, ros-lyrical-controller-interface, ros-lyrical-generate-parameter-library, ros-lyrical-geometry-msgs, ros-lyrical-imu-filter-madgwick, ros-lyrical-realtime-tools, ros-lyrical-urdfdom-headers
+Filename: ./ros-lyrical-uav-controllers_0-2026.12.06.17.57_amd64.deb
+Size: 665104
+MD5sum: b9911a0a6cb7ed0c5aa347083fb17f98
+SHA1: 8fffa953230edbaeccbac59dd4ec84c430c97cee
+SHA256: 59fdd2da6a6f32701036e93cc403d10578fce7b69482a44be08f0c6fb1bd8242
+SHA512: 1e159241e45e0f6a1ad0d7f6a1a2c58ba7a06eb6aacc62fa442a7605bb052f7112ed34a3da847b2019e5fae0ca966fec6d42711a9202b8d2d4f262ff5a28712f
+Description: controllers for UAV
+
+Package: ros-lyrical-uav-description
+Architecture: amd64
+Version: 0-2026.12.06.18.05
+Priority: optional
+Section: misc
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 81
+Depends: ros-lyrical-controller-manager, ros-lyrical-forward-command-controller, ros-lyrical-imu-sensor-broadcaster, ros-lyrical-joint-state-broadcaster, ros-lyrical-magnetometer-broadcaster, ros-lyrical-mujoco-ros2-control, ros-lyrical-pose-broadcaster, ros-lyrical-robot-state-publisher, ros-lyrical-ros2launch, ros-lyrical-state-interfaces-broadcaster, ros-lyrical-uav-controllers, ros-lyrical-uav-drivers, ros-lyrical-uav-mode-manager, ros-lyrical-uav-proxy, ros-lyrical-xacro
+Filename: ./ros-lyrical-uav-description_0-2026.12.06.18.05_amd64.deb
+Size: 10948
+MD5sum: b2bdd1e00b982438c6910557deef4312
+SHA1: 60da3258c801d70c524dc8efa211fe52e99ebae1
+SHA256: 040a4d519744464b40ccf72dcf27c5bf5971a06dcedd93765b6a0949940578b6
+SHA512: f3cdaec3ec75e82fd6921e637d86eb08a8db1c92d134afa76861180bf99cfa01e2e25581842299229988c1b79b7883bf28dd914e020917363c3c7cfa3b72337d
+Description: common robot descriptions and controller configuration
+
+Package: ros-lyrical-uav-drivers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0-2026.12.06.18.00
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-uav-drivers
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 3977
+Depends: ros-lyrical-uav-drivers (= 0-2026.12.06.18.00)
+Filename: ./ros-lyrical-uav-drivers-dbgsym_0-2026.12.06.18.00_amd64.ddeb
+Size: 3761666
+MD5sum: aa8ecc58e9f32e53c3e59b08dce0089a
+SHA1: f92c7419013c05edf71aa65ece6b3d4d10b80f4e
+SHA256: 58d7c434138eb62c0275834ad11d89e78351c45dd9d44c0f21b79dbafd5b195b
+SHA512: 25538fad07f3a70420c94d26d1a94d9d49eb2e3281579ad3c8ea37df8790ab83b867a7420a935e967de1d1ce83fa5509e52ae1f246494fd3e4bbcc5c9f79674f
+Description: debug symbols for ros-lyrical-uav-drivers
+Build-Ids: 0aab1ff96df572995726696eedabb9172cc73f3f d5e9be4ffc9973f1994dfeab07e0dcba04b72b40 da1fe88d7475badcdcee707f62927861bf7ab562 ebe43943c3beff617e6aa02abccccfc15448a061
+
+Package: ros-lyrical-uav-drivers
+Architecture: amd64
+Version: 0-2026.12.06.18.00
+Priority: optional
+Section: misc
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 709
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 4.3), libi2c0 (>= 4.0), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, libi2c-dev, libyaml-cpp-dev, ros-lyrical-hardware-interface, ros-lyrical-pluginlib, ros-lyrical-rclcpp
+Filename: ./ros-lyrical-uav-drivers_0-2026.12.06.18.00_amd64.deb
+Size: 196316
+MD5sum: 0b24b10afec56738f78638d8a98470bc
+SHA1: c1816539e31cd8da25ac97016eec1488716de81e
+SHA256: 0eb342e362b0239efb38dc147b9e9a6e924e1dbd35eee447808daa7e07e286eb
+SHA512: 1405899b130f45243311a7296c743af0d176d1bfd3f8c0dfec8ac5f16919583dbd1359b5689cc79202f983faad92a490a2a37934f6c4c52bea048c443e5eb013
+Description: hardware drivers
+
+Package: ros-lyrical-uav-mode-manager-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0-2026.12.06.18.01
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-uav-mode-manager
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 4273
+Depends: ros-lyrical-uav-mode-manager (= 0-2026.12.06.18.01)
+Filename: ./ros-lyrical-uav-mode-manager-dbgsym_0-2026.12.06.18.01_amd64.ddeb
+Size: 3549492
+MD5sum: 13c434b59a25aaa99a5a1ebaca173fb3
+SHA1: 74cff1f2a53c8b1f0d37c81c4c7fe1d7111e80d8
+SHA256: a5f76dbc10b22988ea4710966ed845b6069a21a4a0368ed69a6e9120b19190f6
+SHA512: 22897188beedae7b1625865591ec45627824dfb8e385548d02d9341715d1c2e1f0c86f7934af26597da36716f955ff833ff8d32df8bf18206ab8a73ef32d1b4f
+Description: debug symbols for ros-lyrical-uav-mode-manager
+Build-Ids: a943d75ef159f9e4ffdb78d1bfe8d46a775c06bd e43c986c22ddcafc681216aaaca659c12d281517
+
+Package: ros-lyrical-uav-mode-manager
+Architecture: amd64
+Version: 0-2026.12.06.18.01
+Priority: optional
+Section: misc
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 878
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), ros-lyrical-control-msgs, ros-lyrical-controller-manager-msgs, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components
+Filename: ./ros-lyrical-uav-mode-manager_0-2026.12.06.18.01_amd64.deb
+Size: 171222
+MD5sum: 85123d4c8b9df8efa33f48f55acfbeb2
+SHA1: fbd24b3044b7d3f6806450d4958822d5cc9ae747
+SHA256: 2d7bb7413eeed5416fda55ca5c2eab2302e98a089ce8b3cb1a31161e9dd68e99
+SHA512: ce6da26333d8835dd56e5260436d10c40a41c04269294e9741dd6fb023595ec6afea8ff4982c6e61fccc1a1f626f10b02b97b5a6d4b35e5434ea48ff4af200be
+Description: switch flight modes via RC channel input
+
+Package: ros-lyrical-uav-proxy-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0-2026.12.06.18.03
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-uav-proxy
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 9278
+Depends: ros-lyrical-uav-proxy (= 0-2026.12.06.18.03)
+Filename: ./ros-lyrical-uav-proxy-dbgsym_0-2026.12.06.18.03_amd64.ddeb
+Size: 7956372
+MD5sum: 816f42ac8ae7121b3fd32b4a142dc11f
+SHA1: 87f76071fb273542c60abdb02e82b3ae642dffbb
+SHA256: 94e463d7d841cc2e759d35df320b4d29398d25ffd8c61b0ae04a6481cfbf315b
+SHA512: 1b2b357fef407344c1998881abed1f1b2c560ff9a2cd0705192036afd926d68f4924b6ee2410e57cdad4d470456ece53c109694eb226a3e71f6b09ccf7d0ef32
+Description: debug symbols for ros-lyrical-uav-proxy
+Build-Ids: 198c46fb1051df07b80bc6768fd6a2a9ba9d50d2 d4261b63fc5aa475c01c6c7e3058f2728663191f ddaec9520a3a4543b113cc45c4a5daec23747b25 f711322e025d37dc53ef38904fe220f0507ca0aa
+
+Package: ros-lyrical-uav-proxy
+Architecture: amd64
+Version: 0-2026.12.06.18.03
+Priority: optional
+Section: misc
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Installed-Size: 1783
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 4.3), libstdc++6 (>= 14), ros-lyrical-hardware-interface, ros-lyrical-mavros-msgs, ros-lyrical-pluginlib, ros-lyrical-rclcpp, ros-lyrical-realtime-tools, ros-lyrical-sensor-msgs
+Filename: ./ros-lyrical-uav-proxy_0-2026.12.06.18.03_amd64.deb
+Size: 313628
+MD5sum: 156af6135d7bfe0f6474aacc8823ec46
+SHA1: 493b63daffb1f7a3b4f500ad3857f1646303f984
+SHA256: d1092b2a7f4b8b7d365c7f54865069775699bd1bc6d718b4ae70770ea9f24de4
+SHA512: 2eb36dc387383751fc89d316059f0d6b0a1c8f2c98b3ea9c14e1f4fc1299c6e06268cff32bfdf3421dbb9adcf8a52536c1c89e357cef33225015355cf731e5bd
+Description: proxy hardware interfaces to ROS topics
+

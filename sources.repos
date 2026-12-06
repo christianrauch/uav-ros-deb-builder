@@ -1,0 +1,5 @@
+repositories:
+  uav:
+    type: git
+    url: https://github.com/christianrauch/uav.git
+    version: 09c19a61efee168e78458509a2f4cf102850fd0d
